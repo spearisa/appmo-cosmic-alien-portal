@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosmic Alien Portal 👽</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.globe.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#4F46E5',
+                        secondary: '#EC4899',
+                        alien: '#00FF88',
+                        cosmic: '#6D28D9'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+        body {
+            font-family: 'Orbitron', sans-serif;
+            overflow-x: hidden;
+        }
+        .alien-text {
+            background: linear-gradient(90deg, #00FF88, #00B2FF);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        .ufo {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+    </style>
+</head>
+<body class="bg-black text-white relative" id="vanta-bg">
+    <div class="min-h-screen flex flex-col">
+        <!-- Navigation -->
+        <nav class="py-6 px-4 lg:px-12 flex justify-between items-center z-10">
+            <div class="text-2xl font-bold alien-text">COSMIC PORTAL</div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#" class="hover:text-alien transition-colors">Home</a>
+                <a href="#" class="hover:text-alien transition-colors">Species</a>
+                <a href="#" class="hover:text-alien transition-colors">Technology</a>
+                <a href="#" class="hover:text-alien transition-colors">Contact</a>
+            </div>
+            <button class="md:hidden">
+                <i data-feather="menu"></i>
+            </button>
+        </nav>
+
+        <!-- Hero Section -->
+        <div class="flex-grow flex flex-col lg:flex-row items-center justify-center px-4 lg:px-12 py-12 z-10">
+            <div class="lg:w-1/2 mb-12 lg:mb-0">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6">
+                    <span class="alien-text">WELCOME TO THE</span><br>
+                    <span class="text-white">INTERGALACTIC PORTAL</span>
+                </h1>
+                <p class="text-gray-300 mb-8 text-lg">
+                    Discover the mysteries of the universe through our collection of alien encounters,
+                    extraterrestrial technologies, and cosmic phenomena. Your journey to the stars begins here.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <button class="bg-gradient-to-r from-alien to-blue-500 text-black font-bold py-3 px-6 rounded-full pulse">
+                        <i data-feather="zap" class="inline mr-2"></i> Initiate Contact
+                    </button>
+                    <button class="border border-alien text-alien font-bold py-3 px-6 rounded-full hover:bg-alien hover:text-black transition-colors">
+                        <i data-feather="search" class="inline mr-2"></i> Explore More
+                    </button>
+                </div>
+            </div>
+            <div class="lg:w-1/2 flex justify-center">
+                <img src="http://static.photos/technology/640x360/42" alt="Alien Technology" class="rounded-2xl shadow-2xl shadow-alien/50 ufo max-w-full h-auto">
+            </div>
+        </div>
+
+        <!-- Floating UFO -->
+        <div class="absolute top-1/4 right-10 opacity-70 ufo z-0">
+            <svg width="100" height="50" viewBox="0 0 100 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M50 0C75 0 100 10 100 25C100 40 75 50 50 50C25 50 0 40 0 25C0 10 25 0 50 0Z" fill="#00FF88"/>
+                <circle cx="50" cy="15" r="5" fill="#6D28D9"/>
+                <circle cx="30" cy="15" r="3" fill="#4F46E5"/>
+                <circle cx="70" cy="15" r="3" fill="#4F46E5"/>
+            </svg>
+        </div>
+    </div>
+
+    <!-- Alien Species Section -->
+    <section class="py-20 px-4 lg:px-12 bg-gradient-to-b from-black to-gray-900 relative overflow-hidden">
+        <div class="absolute w-full h-full top-0 left-0 opacity-20">
+            <div class="grid grid-cols-6 grid-rows-6 w-full h-full">
+                <div class="border border-gray-800"></div>
+                <div class="border border-gray-800"></div>
+                <div class="border border-gray-800"></div>
+                <div class="border border-gray-800"></div>
+                <div class="border border-gray-800"></div>
+                <div class="border border-gray-800"></div>
+                <!-- Repeat for all cells -->
+                <!-- This creates a grid pattern -->
+            </div>
+        </div>
+        
+        <div class="relative z-10">
+            <h2 class="text-3xl md:text-4xl font-bold mb-16 text-center">
+                <span class="alien-text">KNOWN ALIEN SPECIES</span>
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Alien Card 1 -->
+                <div class="bg-gray-900/50 backdrop-blur-sm border border-gray-800 rounded-xl p-6 hover:border-alien transition-colors group">
+                    <div class="flex justify-center mb-6">
+                        <div class="w-32 h-32 rounded-full bg-gradient-to-br from-alien to-blue-500 flex items-center justify-center group-hover:rotate-12 transition-transform">
+                            <i data-feather="user" class="w-16 h-16 text-black"></i>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-center text-alien">Greys</h3>
+                    <p class="text-gray-300 text-center mb-4">Small, gray-skinned beings with large black eyes, known for abductions.</p>
+                    <button class="w-full py-2 border border-gray-700 rounded-lg hover:bg-alien hover:text-black transition-colors flex items-center justify-center">
+                        <i data-feather="info" class="mr-2"></i> Learn More
+                    </button>
+                </div>
+                
+                <!-- Alien Card 2 -->
+                <div class="bg-gray-900/50 backdrop-blur-sm border border-gray-800 rounded-xl p-6 hover:border-alien transition-colors group">
+                    <div class="flex justify-center mb-6">
+                        <div class="w-32 h-32 rounded-full bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center group-hover:rotate-12 transition-transform">
+                            <i data-feather="user" class="w-16 h-16 text-black"></i>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-center text-purple-400">Reptilians</h3>
+                    <p class="text-gray-300 text-center mb-4">Tall, reptilian humanoids believed to have infiltrated human governments.</p>
+                    <button class="w-full py-2 border border-gray-700 rounded-lg hover:bg-purple-500 hover:text-black transition-colors flex items-center justify-center">
+                        <i data-feather="info" class="mr-2"></i> Learn More
+                    </button>
+                </div>
+                
+                <!-- Alien Card 3 -->
+                <div class="bg-gray-900/50 backdrop-blur-sm border border-gray-800 rounded-xl p-6 hover:border-alien transition-colors group">
+                    <div class="flex justify-center mb-6">
+                        <div class="w-32 h-32 rounded-full bg-gradient-to-br from-blue-400 to-cyan-400 flex items-center justify-center group-hover:rotate-12 transition-transform">
+                            <i data-feather="user" class="w-16 h-16 text-black"></i>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-center text-cyan-400">Nordics</h3>
+                    <p class="text-gray-300 text-center mb-4">Tall, blonde, human-like beings with benevolent intentions.</p>
+                    <button class="w-full py-2 border border-gray-700 rounded-lg hover:bg-cyan-400 hover:text-black transition-colors flex items-center justify-center">
+                        <i data-feather="info" class="mr-2"></i> Learn More
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Alien Technology Section -->
+    <section class="py-20 px-4 lg:px-12 bg-black">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold mb-16 text-center">
+                <span class="alien-text">EXTRATERRESTRIAL TECHNOLOGY</span>
+            </h2>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4 text-white">Advanced Propulsion Systems</h3>
+                    <p class="text-gray-300 mb-6">
+                        Our research indicates that many UFO sightings can be attributed to advanced propulsion systems
+                        that manipulate spacetime itself, allowing for faster-than-light travel without violating
+                        Einstein's theory of relativity.
+                    </p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start">
+                            <i data-feather="check-circle" class="text-alien mr-2 mt-1"></i>
+                            <span class="text-gray-300">Antigravity technology</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check-circle" class="text-alien mr-2 mt-1"></i>
+                            <span class="text-gray-300">Electromagnetic propulsion</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check-circle" class="text-alien mr-2 mt-1"></i>
+                            <span class="text-gray-300">Warp drive prototypes</span>
+                        </li>
+                    </ul>
+                    <button class="bg-alien text-black font-bold py-3 px-6 rounded-full hover:bg-blue-500 transition-colors flex items-center">
+                        <i data-feather="download" class="mr-2"></i> Download Research Papers
+                    </button>
+                </div>
+                <div class="relative">
+                    <img src="http://static.photos/technology/640x360/133" alt="Alien Technology" class="rounded-2xl shadow-2xl shadow-alien/50 w-full">
+                    <div class="absolute -bottom-6 -right-6 bg-alien w-24 h-24 rounded-full flex items-center justify-center text-black text-4xl font-bold">
+                        ?
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="py-20 px-4 lg:px-12 bg-gradient-to-b from-black to-gray-900 relative overflow-hidden">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4 text-center">
+                <span class="alien-text">CONTACT THE COSMIC COUNCIL</span>
+            </h2>
+            <p class="text-gray-300 text-center mb-12 max-w-2xl mx-auto">
+                Have you experienced extraterrestrial contact? Share your story with our intergalactic research team.
+            </p>
+            
+            <form class="space-y-6 bg-gray-900/50 backdrop-blur-sm border border-gray-800 rounded-2xl p-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label for="name" class="block text-gray-300 mb-2">Your Name</label>
+                        <input type="text" id="name" class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:ring-2 focus:ring-alien">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-gray-300 mb-2">Your Email</label>
+                        <input type="email" id="email" class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:ring-2 focus:ring-alien">
+                    </div>
+                </div>
+                <div>
+                    <label for="subject" class="block text-gray-300 mb-2">Subject</label>
+                    <select id="subject" class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:ring-2 focus:ring-alien">
+                        <option value="">Select a topic</option>
+                        <option value="sighting">UFO Sighting</option>
+                        <option value="contact">Alien Contact</option>
+                        <option value="technology">Extraterrestrial Technology</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="message" class="block text-gray-300 mb-2">Your Message</label>
+                    <textarea id="message" rows="5" class="w-full bg-gray-800 border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:ring-2 focus:ring-alien"></textarea>
+                </div>
+                <div class="flex items-center">
+                    <input type="checkbox" id="consent" class="mr-2 bg-gray-800 border-gray-700 text-alien focus:ring-alien rounded">
+                    <label for="consent" class="text-gray-300">I consent to interstellar communication</label>
+                </div>
+                <button type="submit" class="w-full bg-gradient-to-r from-alien to-blue-500 text-black font-bold py-4 px-6 rounded-lg hover:opacity-90 transition-opacity flex items-center justify-center">
+                    <i data-feather="send" class="mr-2"></i> Transmit Message
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-12 px-4 lg:px-12 border-t border-gray-800">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4 alien-text">COSMIC PORTAL</h3>
+                    <p class="text-gray-400">
+                        Exploring the mysteries of the universe and documenting extraterrestrial encounters since 1947.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-alien transition-colors">Home</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-alien transition-colors">About</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-alien transition-colors">Species Database</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-alien transition-colors">Technology</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Resources</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-alien transition-colors">Research Papers</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-alien transition-colors">Sighting Reports</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-alien transition-colors">Galactic News</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-alien transition-colors">FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Connect</h4>
+                    <div class="flex space-x-4 mb-4">
+                        <a href="#" class="text-gray-400 hover:text-alien transition-colors">
+                            <i data-feather="facebook"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-alien transition-colors">
+                            <i data-feather="twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-alien transition-colors">
+                            <i data-feather="instagram"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-alien transition-colors">
+                            <i data-feather="youtube"></i>
+                        </a>
+                    </div>
+                    <p class="text-gray-400">
+                        Subscribe to our cosmic newsletter
+                    </p>
+                    <div class="mt-2 flex">
+                        <input type="email" placeholder="Your email" class="bg-gray-800 border border-gray-700 rounded-l-lg px-4 py-2 text-white focus:outline-none focus:ring-1 focus:ring-alien w-full">
+                        <button class="bg-alien text-black px-4 py-2 rounded-r-lg font-bold hover:bg-blue-500 transition-colors">
+                            <i data-feather="send"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-500">
+                <p>© 2023 Cosmic Alien Portal. All rights reserved. Made with <i data-feather="heart" class="inline w-4 h-4 text-pink-500"></i> on Earth.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Vanta.js
+        VANTA.GLOBE({
+            el: "#vanta-bg",
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            minHeight: 200.00,
+            minWidth: 200.00,
+            scale: 1.00,
+            scaleMobile: 1.00,
+            color: 0x00ff88,
+            backgroundColor: 0x0,
+            size: 0.8
+        });
+
+        // Initialize Feather Icons
+        feather.replace();
+        
+        // Floating UFO animation
+        document.addEventListener('DOMContentLoaded', () => {
+            const ufo = document.querySelector('.ufo');
+            let posX = 0;
+            let posY = 0;
+            let velX = 0.5;
+            let velY = 0.3;
+            
+            function animateUFO() {
+                posX += velX;
+                posY += velY;
+                
+                if (posX > window.innerWidth - 100 || posX < 0) {
+                    velX *= -1;
+                }
+                
+                if (posY > window.innerHeight - 100 || posY < 0) {
+                    velY *= -1;
+                }
+                
+                ufo.style.transform = `translate(${posX}px, ${posY}px)`;
+                requestAnimationFrame(animateUFO);
+            }
+            
+            animateUFO();
+        });
+    </script>
+</body>
+</html>
